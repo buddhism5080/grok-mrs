@@ -1,0 +1,6 @@
+payload:
+  # Covers grok.com and all Grok first-party subdomains such as assets.grok.com
+  - "+.grok.com"
+  # Covers x.ai and Grok/xAI first-party subdomains such as api.x.ai, accounts.x.ai,
+  # console.x.ai, docs.x.ai, management-api.x.ai, imagine-public.x.ai, etc.
+  - "+.x.ai"
